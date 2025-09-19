@@ -10,3 +10,5 @@ HTML5のCanvasが内部で保持している描画データ。
 | - | -
 | Base64 | APIに投げるとき or localStorage,DB(?)に保存するとき
 | Uint8ClampedArray | 履歴やIndexedDBに保存するとき or Socket.IOでArrayBufferを投げるとき
+
+正直画像をいったん文字列に変換するのが馬鹿馬鹿しい
